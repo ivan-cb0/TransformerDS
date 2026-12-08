@@ -226,7 +226,7 @@ public final class Main {
         double decimal(String nombre, double defecto) { return Double.parseDouble(valor(nombre, Double.toString(defecto))); }
 
         Estructuras estructuras() {
-            return switch (valor("ds", "referencia")) {
+            return switch (valor("ds", "alumno")) {
                 case "referencia" -> {
                     System.out.println("Estructuras: referencia de Java (demo).");
                     yield new Referencia();
