@@ -2,3 +2,6 @@ target/
 *.jar
 .idea/
 *.iml
+
+# Se incluye el ejecutable principal del proyecto
+!transformer-ds.jar
