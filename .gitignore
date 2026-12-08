@@ -1,5 +1,4 @@
 target/
-resultados/
 *.jar
 .idea/
 *.iml

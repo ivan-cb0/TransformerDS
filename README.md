@@ -7,12 +7,14 @@ Clasifica solicitudes de un asistente en español. El motor de IA está listo pa
 ## Primer arranque
 
 1. Descomprime el ZIP.
-2. Abre PowerShell, CMD o la terminal del IDE en la carpeta que contiene `transformer-ds.jar`.
-3. Comprueba que tienes Java 17 o superior y ejecuta la demo.
+2. Abre PowerShell, CMD o la terminal del IDE en la carpeta del proyecto.
+3. Comprueba que tienes Java 17 o superior y compila el código fuente.
+4. Ejecuta la demo con las estructuras implementadas por el equipo.
 
 ```text
 java -version
-java -jar transformer-ds.jar demo
+java Compilar.java
+java -jar transformer-ds.jar demo --ds alumno
 ```
 
 La demo funciona sin conexión, en CPU. Carga el encoder preentrenado, ajusta sus pesos junto con la cabeza de clasificación, selecciona una época con validación y evalúa la prueba reservada. Luego pasa tres solicitudes por la cola y consulta el historial y los índices.
@@ -26,9 +28,10 @@ Usa un **JDK 17 o superior** y ejecuta desde esta misma carpeta. El proyecto uti
 ```text
 java Compilar.java
 java -jar transformer-ds.jar verificar
+java -jar transformer-ds.jar demo --ds alumno
 ```
 
-El ZIP incluye un JAR listo para la primera ejecución. `Compilar.java` lo reconstruye a partir del código fuente. Las siete pruebas de estructuras empiezan pendientes. Reportan una línea por estructura y código de salida 2 mientras quede alguna pendiente.
+El proyecto incluye un JAR listo para la primera ejecución. `Compilar.java` lo reconstruye a partir del código fuente. El comando `verificar` ejecuta las siete pruebas de las estructuras e informa el resultado de cada una.
 
 Para abrirlo en IntelliJ, Eclipse o NetBeans, importa la carpeta como proyecto Maven. Con Maven instalado puedes empaquetar y ejecutar así. Maven puede descargar sus plugins durante la primera compilación.
 
@@ -43,7 +46,7 @@ Las rutas Java se encuentran bajo `src/main/java/utp/transformerds/`.
 
 | Carpeta o archivo | Contenido |
 |---|---|
-| `alumno/` | Siete clases con TODO. Aquí se implementan las estructuras. |
+| `alumno/` | Siete clases implementadas: lista enlazada, cola FIFO, pila LIFO, ABB, AVL, arreglo de etiquetas y matriz de confusión. |
 | `ds/Estructuras.java` | Interfaces que conectan las implementaciones con el pipeline. |
 | `ds/Referencia.java` | Adaptadores de Java para ejecutar la demo desde el primer día. |
 | `ai/` | Tokenizador, Transformer, preentrenamiento, ajuste, predicción y evaluación provistos. |
@@ -51,7 +54,7 @@ Las rutas Java se encuentran bajo `src/main/java/utp/transformerds/`.
 | `data/massive-es/` en la raíz | Dataset preparado, corpus de preentrenamiento y licencia. |
 | `modelo/` | Encoder base entrenado y curva del preentrenamiento. |
 
-`--ds alumno` conecta las implementaciones del equipo. Puedes probar cada clase mientras avanzas.
+El programa utiliza las implementaciones del equipo por defecto. También puedes indicar `--ds alumno` para seleccionarlas explícitamente o `--ds referencia` para comparar con los adaptadores de referencia.
 
 ```text
 java Compilar.java
@@ -62,6 +65,7 @@ java -jar transformer-ds.jar demo --ds alumno
 ```
 
 [Contratos y casos límite](docs/CONTRATOS.md)  
+[TAD y complejidad](docs/TAD_Y_COMPLEJIDAD.md)  
 [Guía de entrega y sustentación](docs/ENTREGA.md)
 
 ## Ejecutar el pipeline por partes
