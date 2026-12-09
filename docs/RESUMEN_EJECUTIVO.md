@@ -98,30 +98,13 @@ Estos resultados corresponden a la corrida guardada en `resultados/metrics.json`
 
 El archivo `README.md` contiene los requisitos, pasos de compilación y ejecución, comandos de consola y descripción de las carpetas principales. El historial se preparó con commits separados por las estructuras implementadas, la integración, las pruebas y la documentación.
 
-## 7. Video de demostración
-
-**Enlace de YouTube:** pendiente de grabación y publicación.
-
-El video mostrará la presentación del proyecto, el dataset y el modelo, las siete estructuras, la verificación de las pruebas y una demostración de la consola. Se publicará como público o no listado, asegurando que el docente pueda abrirlo.
-
-## 8. Tabla de contribución individual
-
-El proyecto fue desarrollado individualmente.
-
-| Integrante | Usuario GitHub | Actividades realizadas | Evidencias o commits | Contribución |
-|---|---|---|---:|---:|
-| Chura Barrientos, Ivan Jonathan (U24237067) | `ivan-cb0` | Implementación de las siete estructuras, integración con el motor, entrenamiento y evaluación, pruebas, documentación y preparación del repositorio. | 13 commits locales preparados | 100 % |
-| **Total** | — | — | **13** | **100 %** |
-
-Los commits se registraron con el autor `Ivan Jonathan Chura Barrientos` y el correo de Git `ivancb060@gmail.com`. Al publicar el proyecto, el historial podrá revisarse en la pestaña **Commits** de GitHub.
-
-## 9. Declaración de uso de inteligencia artificial
+## 7. Declaración de uso de inteligencia artificial
 
 Se declara que **sí se utilizaron herramientas de inteligencia artificial como apoyo durante el desarrollo**.
 
 ### Herramienta utilizada
 
-- **ChatGPT, de OpenAI:** se utilizó como apoyo para revisar los materiales e indicaciones del proyecto, comprender los contratos de las estructuras, orientar la implementación y corrección de código, y preparar la documentación y el guion de sustentación.
+- **ChatGPT:** se utilizó como apoyo para revisar los materiales e indicaciones del proyecto, comprender los contratos de las estructuras, orientar la implementación y corrección de código, y preparar la documentación y el guion de sustentación.
 
 ### Dónde se utilizó
 
@@ -141,10 +124,3 @@ También se utilizó para organizar los documentos del directorio `docs/` y las 
 
 ChatGPT **no es el modelo que clasifica las solicitudes**. El clasificador utiliza el Transformer Encoder didáctico implementado en Java dentro del proyecto (`utp.transformerds.ai`), junto con el encoder base `modelo/base.tds`. Ese modelo se ajustó con el dataset MASSIVE en español y genera predicciones desde el programa.
 
-### Incorporación y validación
-
-Las sugerencias se revisaron y adaptaron a las firmas de `ds/Estructuras.java` y al código base. Después se compiló el proyecto con `java Compilar.java`, se ejecutó `java -jar transformer-ds.jar verificar` y se obtuvieron siete pruebas aprobadas de siete. También se ejecutó `demo --ds alumno`, se revisaron las métricas del conjunto de prueba y se probó el uso de cola, pila, ABB y AVL desde la consola.
-
-### Responsable
-
-La utilización de ChatGPT y la revisión de los resultados estuvieron a cargo del único integrante: **Ivan Jonathan Chura Barrientos (U24237067, `ivan-cb0`)**. El estudiante es responsable de comprender, explicar y modificar el código durante la sustentación.
