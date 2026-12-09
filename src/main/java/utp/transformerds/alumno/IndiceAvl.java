@@ -4,7 +4,6 @@ import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
 
-/** Arbol AVL: arbol binario de busqueda que se mantiene balanceado. */
 public final class IndiceAvl implements Estructuras.Indice {
     private static class Nodo {
         Resultado dato;
