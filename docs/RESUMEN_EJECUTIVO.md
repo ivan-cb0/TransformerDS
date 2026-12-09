@@ -5,7 +5,6 @@
 **Estudiante:** Ivan Jonathan Chura Barrientos  
 **Código universitario:** U24237067  
 **Usuario de GitHub:** `ivan-cb0`  
-**Repositorio:** [https://github.com/ivan-cb0/TransformerDS](https://github.com/ivan-cb0/TransformerDS)
 
 ## 1. Descripción del proyecto a alto nivel
 
