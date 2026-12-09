@@ -15,19 +15,6 @@ TransformerDS tiene un flujo de entrenamiento y otro de inferencia. Las estructu
 
 ### Flujo de inferencia desde la consola
 
-```mermaid
-flowchart TD
-    A[Usuario escribe una solicitud] --> B[ColaInferencia FIFO]
-    B --> C[Main y ServicioInferencia]
-    C --> D[Transformer: predicción]
-    D --> E[PilaHistorial LIFO]
-    D --> F[IndiceAbb]
-    D --> G[IndiceAvl]
-    E --> H[Consulta del último resultado]
-    F --> I[Búsqueda, eliminación y recorrido]
-    G --> I
-```
-
 1. Cada texto nuevo recibe un ID y se agrega a `ColaInferencia`.
 2. Al procesar, se toma la solicitud que está al frente y el Transformer predice su intención.
 3. El resultado se guarda en `PilaHistorial` y se indexa en el ABB y el AVL.
