@@ -9,7 +9,6 @@ import java.util.List;
 import java.util.Random;
 import java.util.function.DoubleSupplier;
 
-/** Pruebas numéricas y de persistencia del componente de IA provisto. */
 public final class VerificarMotor {
     private VerificarMotor() {}
 
