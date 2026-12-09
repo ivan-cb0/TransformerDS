@@ -2,7 +2,6 @@ package utp.transformerds.alumno;
 
 import utp.transformerds.ds.Estructuras;
 
-/** Selección de las implementaciones que se evaluarán en la entrega. */
 public final class Alumno implements Estructuras {
     public Repositorio repositorio() { return new RepositorioEnlazado(); }
     public Cola cola() { return new ColaInferencia(); }
