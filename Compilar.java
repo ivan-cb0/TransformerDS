@@ -6,7 +6,6 @@ import java.util.Comparator;
 import java.util.List;
 import javax.tools.ToolProvider;
 
-/** Compila y empaqueta desde la raíz del proyecto con un JDK 17 o superior. */
 public class Compilar {
     public static void main(String[] args) throws IOException {
         var compilador = ToolProvider.getSystemJavaCompiler();
