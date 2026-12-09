@@ -1,6 +1,5 @@
 # Cambios implementados sobre el proyecto base
 
-Se mantuvo la estructura general del proyecto TransformerDS. La mayor parte de la implementación propia está en el paquete `utp.transformerds.alumno`; también se conectaron las implementaciones en `Main` mediante la selección predeterminada `alumno`.
 
 | Archivo | Trabajo realizado |
 |---|---|
