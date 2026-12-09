@@ -4,7 +4,6 @@ import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
 
-/** Pila LIFO para conservar los últimos resultados procesados. */
 public final class PilaHistorial implements Estructuras.Pila {
     private static class Nodo {
         Resultado dato;
