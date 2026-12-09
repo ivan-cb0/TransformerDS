@@ -15,7 +15,7 @@ import java.util.Random;
 import utp.transformerds.data.Archivos;
 
 final class Checkpoints {
-    private static final int MAGIC = 0x5444534A; // TDSJ
+    private static final int MAGIC = 0x5444534A; 
     private static final int VERSION = 1;
     private static final int BASE = 1;
     private static final int AJUSTADO = 2;
@@ -41,7 +41,7 @@ final class Checkpoints {
         try (var flujo = new DigestInputStream(Files.newInputStream(ruta), digest);
              var entrada = new DataInputStream(new BufferedInputStream(flujo))) {
             leerCabecera(entrada, BASE);
-            entrada.readUTF(); // Huella del corpus de preentrenamiento.
+            entrada.readUTF(); 
             Encoder base = leerEncoder(entrada);
             fin(entrada);
             return new Base(base, Archivos.hexadecimal(digest));
