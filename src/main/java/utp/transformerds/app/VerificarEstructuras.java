@@ -8,7 +8,6 @@ import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
 import utp.transformerds.ds.Solicitud;
 
-/** Pruebas de contrato por estructura. Reporta cada grupo aunque otro esté pendiente. */
 final class VerificarEstructuras {
     private VerificarEstructuras() {}
 
