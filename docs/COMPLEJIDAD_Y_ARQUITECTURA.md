@@ -50,30 +50,6 @@ Configuración de la corrida incluida:
 - Semilla: 42.
 - Optimizador: Adam.
 
-## 4. Complejidad temporal (Big O)
-
-Sea `n` el número de elementos, `h` la altura del árbol, `K` la cantidad de clases y `e` la cantidad de etiquetas recibidas por `ArregloEtiquetas`.
-
-| Estructura | Operación | Complejidad | Explicación sencilla |
-|---|---|---:|---|
-| Lista enlazada | `insertar` | O(n) | Primero busca si el ID ya existe; después agrega al final. |
-| Lista enlazada | `buscar` / `eliminar` | O(n) | Puede recorrer todos los nodos. |
-| Lista enlazada | `recorrer` | O(n) | Visita cada muestra una vez. |
-| Lista enlazada | `cantidad` / `estaVacio` | O(1) | Consulta el contador. |
-| Arreglo de etiquetas | `codificar` | O(K² + eK + e²) | Valida clases repetidas, busca cada etiqueta y evita duplicados. |
-| Matriz de confusión | `registrar` | O(K + r + p) | Valida índices; luego actualiza la celda o los cuatro contadores por clase. |
-| Matriz de confusión | `copia` | O(K²) | Copia todas las filas y columnas (en modo multietiqueta son cuatro columnas por clase). |
-| Cola FIFO | `encolar`, `desencolar`, `frente`, `cantidad` | O(1) | Usa referencias directas al frente y al final. |
-| Pila LIFO | `apilar`, `desapilar`, `cima`, `cantidad` | O(1) | Opera directamente sobre la cima. |
-| ABB | `insertar`, `buscar`, `eliminar` | O(h) | Depende de la altura; el peor caso es O(n). |
-| ABB | `enOrden` / `altura` | O(n) | Recorre el árbol. |
-| AVL | `insertar`, `buscar`, `eliminar` | O(log n) | El balanceo mantiene la altura logarítmica. |
-| AVL | `enOrden` | O(n) | Visita cada nodo. |
-| AVL | `altura` | O(1) | La altura está guardada en la raíz. |
-
-En la fila de matriz, `r` es la cantidad de índices reales y `p` la cantidad de índices predichos. La validación crea arreglos auxiliares del tamaño `K`; por eso se incluye `K` en el costo.
-
-## 5. Diferencia entre ABB y AVL
 
 El ABB ordena los resultados por su ID, pero no se balancea automáticamente. Si se insertan IDs ascendentes, puede formar una cadena y llegar a una altura cercana a `n`. En ese caso, buscar también puede costar O(n).
 
