@@ -4,7 +4,6 @@ import java.util.Objects;
 import utp.transformerds.data.Muestra;
 import utp.transformerds.ds.Estructuras;
 
-/** Repositorio de muestras usando una lista simplemente enlazada. */
 public final class RepositorioEnlazado implements Estructuras.Repositorio {
     private static class Nodo {
         Muestra dato;
