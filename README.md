@@ -5,8 +5,6 @@
 **GitHub:** [ivan-cb0/TransformerDS](https://github.com/ivan-cb0/TransformerDS)  
 **Dataset:** MASSIVE 1.1
 
-TransformerDS es un programa de consola que clasifica solicitudes cortas escritas en español. El proyecto combina un modelo Transformer Encoder incluido en el material base con siete estructuras de datos implementadas en Java.
-
 ## ¿Qué hace el proyecto?
 
 El usuario puede escribir solicitudes como «pon una alarma para mañana» o «qué temperatura hará mañana». El modelo analiza el texto y devuelve la intención que considera más probable.
