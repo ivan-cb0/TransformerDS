@@ -1,9 +1,9 @@
-# TransformerDS · Proyecto final en Java
+# TransformerDS · Proyecto final
 
 **Curso:** Algoritmos y Estructuras de Datos — UTP  
 **Estudiante:** Ivan Jonathan Chura Barrientos · **Código:** U24237067  
 **GitHub:** [ivan-cb0/TransformerDS](https://github.com/ivan-cb0/TransformerDS)  
-**Dataset:** MASSIVE 1.1 en español (Track D, seis intenciones)
+**Dataset:** MASSIVE 1.1
 
 TransformerDS es un programa de consola que clasifica solicitudes cortas escritas en español. El proyecto combina un modelo Transformer Encoder incluido en el material base con siete estructuras de datos implementadas en Java.
 
