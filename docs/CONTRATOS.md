@@ -12,24 +12,3 @@ Las siete implementaciones se encuentran en `src/main/java/utp/transformerds/alu
 | `ArregloEtiquetas` | `Estructuras.Etiquetas` | Convierte etiquetas de texto a índices enteros usando arreglos. |
 | `MatrizConfusion` | `Estructuras.Matriz` | Registra los conteos de clasificación y devuelve una copia profunda. |
 
-
-## Verificación automática
-
-Desde la carpeta raíz del proyecto:
-
-```bash
-java Compilar.java
-java -jar transformer-ds.jar verificar
-```
-
-Para probar una estructura específica:
-
-```bash
-java -jar transformer-ds.jar verificar --solo repo
-java -jar transformer-ds.jar verificar --solo cola
-java -jar transformer-ds.jar verificar --solo pila
-java -jar transformer-ds.jar verificar --solo abb
-java -jar transformer-ds.jar verificar --solo avl
-java -jar transformer-ds.jar verificar --solo arreglo
-java -jar transformer-ds.jar verificar --solo matriz
-```
