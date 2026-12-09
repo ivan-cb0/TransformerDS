@@ -49,4 +49,5 @@ Son resultados de la configuración y particiones incluidas en este proyecto. No
 
 El proyecto trae un Transformer Encoder didáctico implementado en Java dentro de `utp.transformerds.ai`, un encoder base en `modelo/base.tds` y un proceso de ajuste fino con el dataset MASSIVE en español. ChatGPT se utilizó como herramienta de apoyo durante el desarrollo y la documentación; este uso se declara en `docs/RESUMEN_EJECUTIVO.md`.
 
+## LINK DEL VIDEO EXPLICANDO EL PROYECTO 
 
