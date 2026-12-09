@@ -3,13 +3,11 @@ package utp.transformerds.alumno;
 import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 
-/** Convierte nombres de etiquetas en posiciones de un arreglo. */
 public final class ArregloEtiquetas implements Estructuras.Etiquetas {
     public int[] codificar(String[] clases, String[] etiquetas) {
         Objects.requireNonNull(clases, "Las clases no pueden ser null");
         Objects.requireNonNull(etiquetas, "Las etiquetas no pueden ser null");
 
-        // Las clases deben ser únicas para que cada etiqueta tenga un solo índice.
         for (int i = 0; i < clases.length; i++) {
             if (clases[i] == null) {
                 throw new IllegalArgumentException("No puede haber clases null.");
@@ -38,7 +36,6 @@ public final class ArregloEtiquetas implements Estructuras.Etiquetas {
                 throw new IllegalArgumentException("Etiqueta desconocida: " + etiquetas[i]);
             }
 
-            // No se permite repetir una misma etiqueta en la entrada.
             for (int j = 0; j < i; j++) {
                 if (salida[j] == posicion) {
                     throw new IllegalArgumentException("Etiqueta repetida: " + etiquetas[i]);
