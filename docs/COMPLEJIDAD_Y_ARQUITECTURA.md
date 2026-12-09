@@ -57,7 +57,7 @@ El AVL realiza rotaciones después de las inserciones y eliminaciones para conse
 
 En las verificaciones del proyecto se insertan IDs consecutivos y se comprueba el comportamiento de ambos índices. El AVL también se prueba después de varias eliminaciones.
 
-## 6. Resultados de la evaluación
+## 4. Resultados de la evaluación
 
 Los datos de `resultados/metrics.json` corresponden a la corrida incluida:
 
@@ -72,7 +72,7 @@ La clase `email_sendemail` obtuvo el mejor F1 de esta evaluación (`0.9895`, 47 
 
 Los resultados pueden cambiar si se modifica el dataset, la semilla, la configuración o el código de entrenamiento.
 
-## 7. Archivos de resultados
+## 5. Archivos de resultados
 
 | Archivo | Contenido |
 |---|---|
