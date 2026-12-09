@@ -5,22 +5,6 @@
 **GitHub:** [ivan-cb0/TransformerDS](https://github.com/ivan-cb0/TransformerDS)  
 **Dataset:** MASSIVE 1.1
 
-## ¿Qué hace el proyecto?
-
-El usuario puede escribir solicitudes como «pon una alarma para mañana» o «qué temperatura hará mañana». El modelo analiza el texto y devuelve la intención que considera más probable.
-
-Para cumplir el trabajo del curso, el programa utiliza estas estructuras propias:
-
-1. **RepositorioEnlazado:** lista enlazada simple para guardar y recorrer las muestras del dataset.
-2. **ArregloEtiquetas:** convierte las etiquetas de texto en posiciones numéricas.
-3. **MatrizConfusion:** registra las predicciones para evaluar el modelo.
-4. **ColaInferencia:** organiza las solicitudes pendientes con FIFO.
-5. **PilaHistorial:** conserva los resultados con LIFO.
-6. **IndiceAbb:** permite buscar y eliminar resultados por ID usando un árbol binario de búsqueda.
-7. **IndiceAvl:** realiza esas operaciones con un árbol que se mantiene balanceado.
-
-Las implementaciones están en `src/main/java/utp/transformerds/alumno/` y cumplen las interfaces de `ds/Estructuras.java`.
-
 
 ## Primera ejecución
 
