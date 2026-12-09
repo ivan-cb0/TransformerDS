@@ -21,42 +21,6 @@ El comando `verificar` comprueba las siete estructuras. La salida esperada termi
 
 El comando `demo --ds alumno` utiliza nuestras implementaciones, ejecuta el ajuste fino, evalúa el conjunto de prueba y muestra una pequeña demostración de la cola, pila, ABB y AVL.
 
-## Abrir en Apache NetBeans
-
-También puedes abrirlo con Maven desde una terminal:
-
-```bash
-mvn package
-java -jar target/transformer-ds.jar verificar
-```
-
-## Usar la consola interactiva
-
-Después de generar el modelo entrenado, ejecuta:
-
-```bash
-java -jar transformer-ds.jar consola --ds alumno
-```
-
-Dentro de la consola puedes escribir:
-
-```text
-agregar pon una alarma para las siete
-agregar pon una cancion de rock
-agregar dime como esta el clima hoy
-frente
-procesar
-procesar
-ultimo
-buscar 1
-orden
-eliminar 1
-estado
-salir
-```
-
-`agregar` pone una solicitud en la cola. `procesar` toma la primera solicitud y la clasifica. `ultimo` consulta la cima de la pila. `buscar`, `orden` y `eliminar` permiten revisar los resultados en los árboles.
-
 ## Entrenamiento y evaluación por separado
 
 El proyecto incluye el encoder base en `modelo/base.tds` y el dataset preparado en `data/massive-es/`. Para repetir el ajuste fino y luego evaluar:
