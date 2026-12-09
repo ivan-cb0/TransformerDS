@@ -6,19 +6,6 @@ TransformerDS tiene un flujo de entrenamiento y otro de inferencia. Las estructu
 
 ### Flujo de entrenamiento y evaluación
 
-```mermaid
-flowchart TD
-    A[train.csv y valid.csv] --> B[Lectura y validación del Dataset]
-    B --> C[RepositorioEnlazado]
-    C --> D[ArregloEtiquetas]
-    D --> E[Transformer Encoder]
-    E --> F[Ajuste fino con Adam]
-    F --> G[Selección de época con validación]
-    G --> H[test.csv]
-    H --> I[MatrizConfusion]
-    I --> J[Métricas y modelo ajustado]
-```
-
 1. `Dataset` lee y valida los archivos CSV.
 2. Cada partición se carga en `RepositorioEnlazado`, que evita IDs duplicados y conserva el orden de inserción.
 3. `ArregloEtiquetas` convierte las intenciones a posiciones numéricas.
