@@ -4,7 +4,6 @@ import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
 
-/** Arbol binario de busqueda ordenado por el ID del resultado. */
 public final class IndiceAbb implements Estructuras.Indice {
     private static class Nodo {
         Resultado dato;
@@ -79,7 +78,6 @@ public final class IndiceAbb implements Estructuras.Indice {
                 return actual.izquierdo;
             }
 
-            // Si tiene dos hijos, se reemplaza por el menor del subarbol derecho.
             Nodo sucesor = menor(actual.derecho);
             actual.dato = sucesor.dato;
             actual.derecho = eliminarMenor(actual.derecho);
