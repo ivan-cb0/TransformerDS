@@ -49,25 +49,7 @@ Son resultados de la configuración y particiones incluidas en este proyecto. No
 
 El proyecto trae un Transformer Encoder didáctico implementado en Java dentro de `utp.transformerds.ai`, un encoder base en `modelo/base.tds` y un proceso de ajuste fino con el dataset MASSIVE en español. ChatGPT se utilizó como herramienta de apoyo durante el desarrollo y la documentación; este uso se declara en `docs/RESUMEN_EJECUTIVO.md`.
 
-## Estructura principal de carpetas
 
-```text
-TransformerDS/
-├── data/massive-es/       Dataset y corpus de preentrenamiento
-├── docs/                  Resumen, arquitectura, TAD y guía del video
-├── modelo/                Encoder base
-├── resultados/            Modelo ajustado y métricas de la corrida
-├── src/main/java/
-│   └── utp/transformerds/
-│       ├── ai/             Motor Transformer y entrenamiento
-│       ├── alumno/         Siete estructuras implementadas
-│       ├── app/            Main, consola y verificaciones
-│       ├── data/           Lectura y validación del dataset
-│       └── ds/             Interfaces y clases del proyecto
-├── Compilar.java
-├── pom.xml
-└── transformer-ds.jar
-```
 
 ## Documentación
 
