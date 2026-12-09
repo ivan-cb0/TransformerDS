@@ -3,7 +3,6 @@ package utp.transformerds.alumno;
 import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 
-/** Matriz de confusion para clasificacion simple o multietiqueta. */
 public final class MatrizConfusion implements Estructuras.Matriz {
     private final int[][] celdas;
     private final boolean multi;
@@ -34,18 +33,17 @@ public final class MatrizConfusion implements Estructuras.Matriz {
             return;
         }
 
-        // En multietiqueta las columnas se guardan como TN, FP, FN y TP.
         for (int i = 0; i < clases; i++) {
             boolean real = realesMarcadas[i];
             boolean predicha = predichasMarcadas[i];
             if (!real && !predicha) {
-                celdas[i][0]++; // TN
+                celdas[i][0]++; 
             } else if (!real) {
-                celdas[i][1]++; // FP
+                celdas[i][1]++; 
             } else if (!predicha) {
-                celdas[i][2]++; // FN
+                celdas[i][2]++; 
             } else {
-                celdas[i][3]++; // TP
+                celdas[i][3]++;
             }
         }
     }
