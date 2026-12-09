@@ -17,19 +17,3 @@ Subconjunto didáctico de **MASSIVE 1.1**
 
 Se preservan las particiones oficiales `train`, `dev` y `test`. El importador filtra las seis intenciones, reordena cada partición con una semilla fija, limita los tamaños por clase y descarta textos normalizados repetidos. Se exportan ID, texto e intención. `pretrain.txt` contiene 6 000 textos sin etiquetas de otras intenciones de la partición oficial train. De ellos, 5 975 tenían al menos un token enmascarable con el vocabulario seleccionado. El importador prepara el corpus antes de filtrar validación y test y evita repetir sus textos en esas particiones.
 
-## Formato para otro track
-
-Se coloca `train.csv`, `valid.csv` y `test.csv` juntos. Cada archivo lleva encabezado `id,texto,etiqueta`, coma como separador y codificación UTF-8. Para un campo con comas, enciérralo entre comillas dobles. En modo multi, separa las etiquetas por `|`. Usa IDs y textos únicos en todas las particiones. Train debe contener todas las clases usadas en valid y test. Mantén los splits oficiales cuando estén disponibles.
-
-```csv
-id,texto,etiqueta
-d-001,"Pon una alarma a las siete, por favor",alarm_set
-d-002,"¿Qué tiempo hará mañana?",weather_query
-```
-
-```csv
-id,texto,etiqueta
-e-001,"I am relieved and grateful",gratitude|relief
-```
-
-Conserva un procedimiento de preparación reproducible para el track aprobado. Para reproducir preentrenamiento con un corpus propio usa un TXT UTF-8 con un ejemplo por línea y textos provenientes del entrenamiento. Mantén validación y test reservados. La aplicación admite clasificación simple y multietiqueta con el mismo contrato de datos.
