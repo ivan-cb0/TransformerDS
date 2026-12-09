@@ -47,7 +47,7 @@ Son resultados de la configuración y particiones incluidas en este proyecto. No
 
 ## ¿Qué IA se utilizó?
 
-El clasificador no utiliza ChatGPT para predecir. El proyecto trae un Transformer Encoder didáctico implementado en Java dentro de `utp.transformerds.ai`, un encoder base en `modelo/base.tds` y un proceso de ajuste fino con el dataset MASSIVE en español. ChatGPT se utilizó como herramienta de apoyo durante el desarrollo y la documentación; este uso se declara en `docs/RESUMEN_EJECUTIVO.md`.
+El proyecto trae un Transformer Encoder didáctico implementado en Java dentro de `utp.transformerds.ai`, un encoder base en `modelo/base.tds` y un proceso de ajuste fino con el dataset MASSIVE en español. ChatGPT se utilizó como herramienta de apoyo durante el desarrollo y la documentación; este uso se declara en `docs/RESUMEN_EJECUTIVO.md`.
 
 ## Estructura principal de carpetas
 
