@@ -17,12 +17,6 @@ Subconjunto didáctico de **MASSIVE 1.1**
 
 Se preservan las particiones oficiales `train`, `dev` y `test`. El importador filtra las seis intenciones, reordena cada partición con una semilla fija, limita los tamaños por clase y descarta textos normalizados repetidos. Se exportan ID, texto e intención. `pretrain.txt` contiene 6 000 textos sin etiquetas de otras intenciones de la partición oficial train. De ellos, 5 975 tenían al menos un token enmascarable con el vocabulario seleccionado. El importador prepara el corpus antes de filtrar validación y test y evita repetir sus textos en esas particiones.
 
-Para recrear los datos, descarga la versión 1.1 del origen oficial, extrae el archivo `1.1/data/es-ES.jsonl` y pasa su ruta. El comando genera los tres CSV y el corpus en la carpeta indicada. El ZIP del proyecto trae esos archivos preparados. [Descarga oficial de MASSIVE 1.1](https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.1.tar.gz).
-
-```text
-java -jar transformer-ds.jar preparar-massive --origen "1.1/data/es-ES.jsonl" --datos resultados/massive-es
-```
-
 ## Formato para otro track
 
 Coloca `train.csv`, `valid.csv` y `test.csv` juntos. Cada archivo lleva encabezado `id,texto,etiqueta`, coma como separador y codificación UTF-8. Para un campo con comas, enciérralo entre comillas dobles. En modo multi, separa las etiquetas por `|`. Usa IDs y textos únicos en todas las particiones. Train debe contener todas las clases usadas en valid y test. Mantén los splits oficiales cuando estén disponibles.
