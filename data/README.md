@@ -19,7 +19,7 @@ Se preservan las particiones oficiales `train`, `dev` y `test`. El importador fi
 
 ## Formato para otro track
 
-Coloca `train.csv`, `valid.csv` y `test.csv` juntos. Cada archivo lleva encabezado `id,texto,etiqueta`, coma como separador y codificación UTF-8. Para un campo con comas, enciérralo entre comillas dobles. En modo multi, separa las etiquetas por `|`. Usa IDs y textos únicos en todas las particiones. Train debe contener todas las clases usadas en valid y test. Mantén los splits oficiales cuando estén disponibles.
+Se coloca `train.csv`, `valid.csv` y `test.csv` juntos. Cada archivo lleva encabezado `id,texto,etiqueta`, coma como separador y codificación UTF-8. Para un campo con comas, enciérralo entre comillas dobles. En modo multi, separa las etiquetas por `|`. Usa IDs y textos únicos en todas las particiones. Train debe contener todas las clases usadas en valid y test. Mantén los splits oficiales cuando estén disponibles.
 
 ```csv
 id,texto,etiqueta
