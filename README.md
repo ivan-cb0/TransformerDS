@@ -134,5 +134,3 @@ TransformerDS/
 - [Cambios implementados](docs/CAMBIOS_IMPLEMENTADOS.md)
 
 ## Video de demostración
-
-**Enlace de YouTube:** pendiente de grabación y publicación. Cuando el video esté listo, se agregará aquí y en el resumen ejecutivo. El video puede ser público o no listado, pero debe permitir el acceso al docente.
