@@ -12,7 +12,6 @@ import java.util.Random;
 import java.util.Set;
 import java.util.regex.Pattern;
 
-/** Produce el subconjunto del curso a partir del es-ES.jsonl oficial de MASSIVE 1.1. */
 public final class Massive {
     private static final Set<String> CLASES = Set.of(
             "alarm_set", "calendar_set", "cooking_recipe", "email_sendemail", "play_music", "weather_query");
@@ -56,7 +55,6 @@ public final class Massive {
         Collections.shuffle(train, new Random(2026));
         Csv.guardar(destino.resolve("train.csv"), subconjunto(train, vistos, 160, "train"));
 
-        // El corpus sin etiquetas se construye solo con la partición oficial train.
         StringBuilder corpus = new StringBuilder();
         int n = 0;
         for (Entrada entrada : train) {
