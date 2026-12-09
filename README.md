@@ -23,7 +23,7 @@ El comando `demo --ds alumno` utiliza nuestras implementaciones, ejecuta el ajus
 
 ## Entrenamiento y evaluación 
 
-El proyecto incluye el encoder base en `modelo/base.tds` y el dataset preparado en `data/massive-es/`. Para repetir el ajuste fino y luego evaluar:
+
 
 ```bash
 java -jar transformer-ds.jar entrenar --ds alumno
