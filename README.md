@@ -21,7 +21,7 @@ El comando `verificar` comprueba las siete estructuras. La salida esperada termi
 
 El comando `demo --ds alumno` utiliza nuestras implementaciones, ejecuta el ajuste fino, evalúa el conjunto de prueba y muestra una pequeña demostración de la cola, pila, ABB y AVL.
 
-## Entrenamiento y evaluación por separado
+## Entrenamiento y evaluación 
 
 El proyecto incluye el encoder base en `modelo/base.tds` y el dataset preparado en `data/massive-es/`. Para repetir el ajuste fino y luego evaluar:
 
