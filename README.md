@@ -1,133 +1,150 @@
 # TransformerDS · Proyecto final en Java
 
-**UTP · Algoritmos y Estructuras de Datos**
+**Curso:** Algoritmos y Estructuras de Datos — UTP  
+**Estudiante:** Ivan Jonathan Chura Barrientos · **Código:** U24237067  
+**GitHub:** [ivan-cb0/TransformerDS](https://github.com/ivan-cb0/TransformerDS)  
+**Dataset:** MASSIVE 1.1 en español (Track D, seis intenciones)
 
-Clasifica solicitudes de un asistente en español. El motor de IA está listo para ejecutar. El equipo implementa y conecta sus propias estructuras con los contratos del proyecto.
+TransformerDS es un programa de consola que clasifica solicitudes cortas escritas en español. El proyecto combina un modelo Transformer Encoder incluido en el material base con siete estructuras de datos implementadas en Java.
 
-## Primer arranque
+## ¿Qué hace el proyecto?
 
-1. Descomprime el ZIP.
-2. Abre PowerShell, CMD o la terminal del IDE en la carpeta del proyecto.
-3. Comprueba que tienes Java 17 o superior y compila el código fuente.
-4. Ejecuta la demo con las estructuras implementadas por el equipo.
+El usuario puede escribir solicitudes como «pon una alarma para mañana» o «qué temperatura hará mañana». El modelo analiza el texto y devuelve la intención que considera más probable.
 
-```text
+Para cumplir el trabajo del curso, el programa utiliza estas estructuras propias:
+
+1. **RepositorioEnlazado:** lista enlazada simple para guardar y recorrer las muestras del dataset.
+2. **ArregloEtiquetas:** convierte las etiquetas de texto en posiciones numéricas.
+3. **MatrizConfusion:** registra las predicciones para evaluar el modelo.
+4. **ColaInferencia:** organiza las solicitudes pendientes con FIFO.
+5. **PilaHistorial:** conserva los resultados con LIFO.
+6. **IndiceAbb:** permite buscar y eliminar resultados por ID usando un árbol binario de búsqueda.
+7. **IndiceAvl:** realiza esas operaciones con un árbol que se mantiene balanceado.
+
+Las implementaciones están en `src/main/java/utp/transformerds/alumno/` y cumplen las interfaces de `ds/Estructuras.java`.
+
+## Requisitos
+
+- JDK 17 o superior.
+- Windows, Linux o macOS.
+- Apache NetBeans es opcional. El proyecto también se puede ejecutar desde CMD, PowerShell o cualquier terminal.
+- Maven es opcional para abrir y construir el proyecto como proyecto Maven.
+
+## Primera ejecución
+
+Descomprime el proyecto y abre una terminal en la carpeta que contiene `Compilar.java` y `pom.xml`.
+
+```bash
 java -version
 java Compilar.java
-java -jar transformer-ds.jar demo --ds alumno
-```
-
-La demo funciona sin conexión, en CPU. Carga el encoder preentrenado, ajusta sus pesos junto con la cabeza de clasificación, selecciona una época con validación y evalúa la prueba reservada. Luego pasa tres solicitudes por la cola y consulta el historial y los índices.
-
-La corrida de referencia con semilla 42 obtuvo **91.79 % de exactitud** y **0.9167 de macro-F1** en los **280 casos** de prueba del subconjunto incluido. Son resultados de esa configuración y de seis intenciones.
-
-## Compilar al editar el código
-
-Usa un **JDK 17 o superior** y ejecuta desde esta misma carpeta. El proyecto utiliza la biblioteca estándar de Java.
-
-```text
-java Compilar.java
 java -jar transformer-ds.jar verificar
 java -jar transformer-ds.jar demo --ds alumno
 ```
 
-El proyecto incluye un JAR listo para la primera ejecución. `Compilar.java` lo reconstruye a partir del código fuente. El comando `verificar` ejecuta las siete pruebas de las estructuras e informa el resultado de cada una.
+El comando `verificar` comprueba las siete estructuras. La salida esperada termina con `Estructuras aprobadas: 7/7`.
 
-Para abrirlo en IntelliJ, Eclipse o NetBeans, importa la carpeta como proyecto Maven. Con Maven instalado puedes empaquetar y ejecutar así. Maven puede descargar sus plugins durante la primera compilación.
+El comando `demo --ds alumno` utiliza nuestras implementaciones, ejecuta el ajuste fino, evalúa el conjunto de prueba y muestra una pequeña demostración de la cola, pila, ABB y AVL.
 
-```text
+## Abrir en Apache NetBeans
+
+1. Abre Apache NetBeans.
+2. Selecciona **File → Open Project**.
+3. Busca y selecciona la carpeta del proyecto, donde está el archivo `pom.xml`.
+4. Abre el proyecto y ejecuta **Clean and Build**.
+5. Para ejecutar los comandos del programa, abre la terminal integrada de NetBeans en la carpeta raíz y escribe uno de los comandos de la sección anterior.
+
+También puedes abrirlo con Maven desde una terminal:
+
+```bash
 mvn package
-java -jar target/transformer-ds.jar demo
+java -jar target/transformer-ds.jar verificar
 ```
 
-## Dónde trabaja el equipo
+## Usar la consola interactiva
 
-Las rutas Java se encuentran bajo `src/main/java/utp/transformerds/`.
+Después de generar el modelo entrenado, ejecuta:
 
-| Carpeta o archivo | Contenido |
-|---|---|
-| `alumno/` | Siete clases implementadas: lista enlazada, cola FIFO, pila LIFO, ABB, AVL, arreglo de etiquetas y matriz de confusión. |
-| `ds/Estructuras.java` | Interfaces que conectan las implementaciones con el pipeline. |
-| `ds/Referencia.java` | Adaptadores de Java para ejecutar la demo desde el primer día. |
-| `ai/` | Tokenizador, Transformer, preentrenamiento, ajuste, predicción y evaluación provistos. |
-| `data/` en el código Java | Lectura de CSV, validación de particiones y preparación de MASSIVE. |
-| `data/massive-es/` en la raíz | Dataset preparado, corpus de preentrenamiento y licencia. |
-| `modelo/` | Encoder base entrenado y curva del preentrenamiento. |
-
-El programa utiliza las implementaciones del equipo por defecto. También puedes indicar `--ds alumno` para seleccionarlas explícitamente o `--ds referencia` para comparar con los adaptadores de referencia.
-
-```text
-java Compilar.java
-java -jar transformer-ds.jar verificar --solo repo
-java -jar transformer-ds.jar verificar --solo avl
-java -jar transformer-ds.jar verificar
-java -jar transformer-ds.jar demo --ds alumno
+```bash
+java -jar transformer-ds.jar consola --ds alumno
 ```
 
-[Contratos y casos límite](docs/CONTRATOS.md)  
-[TAD y complejidad](docs/TAD_Y_COMPLEJIDAD.md)  
-[Guía de entrega y sustentación](docs/ENTREGA.md)
-
-## Ejecutar el pipeline por partes
+Dentro de la consola puedes escribir:
 
 ```text
-java -jar transformer-ds.jar entrenar
-java -jar transformer-ds.jar evaluar
-java -jar transformer-ds.jar predecir --texto "pon una alarma para mañana a las siete"
-java -jar transformer-ds.jar consola
-```
-
-En la consola escribe una orden por línea. Las solicitudes se procesan en el orden en que entraron. Cada resultado se apila y se registra por ID en ambos árboles.
-
-```text
-agregar qué temperatura hará mañana en Madrid
-agregar reproduce una canción de rock
-estado
-procesar
+agregar pon una alarma para las siete
+agregar pon una cancion de rock
+agregar dime como esta el clima hoy
 frente
+procesar
 procesar
 ultimo
 buscar 1
 orden
 eliminar 1
-desapilar
 estado
 salir
 ```
 
-| Archivo de `resultados/` | Cómo se usa |
-|---|---|
-| `modelo.tds` | Checkpoint ajustado, con vocabulario, clases y pesos. |
-| `historial_validacion.csv` | Pérdidas y métricas por época. La época 0 usa el encoder base con una cabeza recién inicializada. |
-| `metrics.json` | Exactitud, macro-F1, métricas por clase, parámetros, huellas SHA-256 y cambio L2 del encoder. |
-| `confusion_matrix.csv` | En modo simple, fila real y columna predicha. En modo multi, TN, FP, FN y TP por clase. |
-| `predicciones.csv` | Etiquetas y puntuaciones por cada caso de prueba. |
+`agregar` pone una solicitud en la cola. `procesar` toma la primera solicitud y la clasifica. `ultimo` consulta la cima de la pila. `buscar`, `orden` y `eliminar` permiten revisar los resultados en los árboles.
 
-`entrenar` usa exclusivamente `train.csv` y `valid.csv`. Guarda la época con mayor macro-F1 de validación, con desempate por menor pérdida. `evaluar` comprueba que train y valid coincidan con el checkpoint y abre `test.csv`. Usa `--salida` para conservar corridas separadas.
+## Entrenamiento y evaluación por separado
 
-## Usar otro track aprobado
+El proyecto incluye el encoder base en `modelo/base.tds` y el dataset preparado en `data/massive-es/`. Para repetir el ajuste fino y luego evaluar:
 
-Prepara los tres CSV UTF-8 descritos en [data/README.md](data/README.md). El proyecto incluye MASSIVE es-ES. Para los demás tracks se requiere el dataset preparado por el equipo o el docente.
-
-```text
-java -jar transformer-ds.jar entrenar --datos data/mi-track --base modelo/base.tds --salida resultados/mi-track
-java -jar transformer-ds.jar evaluar --datos data/mi-track --modelo resultados/mi-track/modelo.tds --salida resultados/mi-track
+```bash
+java -jar transformer-ds.jar entrenar --ds alumno
+java -jar transformer-ds.jar evaluar --ds alumno
 ```
 
-Para GoEmotions u otro problema multietiqueta, agrega `--modo multi` al comando de entrenamiento. En ese modo cada clase tiene una probabilidad independiente y se selecciona con umbral fijo de 0.50. La exactitud exige coincidencia de todo el conjunto de etiquetas. Si tu corpus está en otro idioma, prepara un archivo de textos de entrenamiento en ese idioma, crea su encoder base y pasa la ruta con `--base`.
+La configuración usada para los resultados incluidos es: 14 épocas, lote 16, tasa de aprendizaje 0.0015 y semilla 42. El programa guarda el modelo ajustado y las métricas en `resultados/`.
 
-## Modelo y reproducción del encoder base
+## Resultados registrados
 
-El motor incluye un Transformer encoder didáctico de una capa, dos cabezas de atención, dimensión 24 y hasta 23 tokens de texto más `[CLS]`. Tiene embeddings de tokens y posiciones, autoatención bidireccional, conexiones residuales, normalización y una red feed-forward. En preentrenamiento aprende a recuperar un token enmascarado por ejemplo. En el ajuste supervisado, Adam aplica gradientes al encoder y a la cabeza de clasificación.
+En la corrida incluida, el modelo obtuvo los siguientes resultados en los 280 ejemplos reservados para prueba:
 
-La demo carga `modelo/base.tds`. Si necesitas reproducirlo, el siguiente comando lee el corpus provisto y guarda un nuevo checkpoint y su curva. El checkpoint incluido se generó con estos parámetros.
+| Métrica | Resultado |
+|---|---:|
+| Exactitud | 91.79 % |
+| Macro-F1 | 0.9167 |
+| Pérdida | 0.3173 |
+| Ejemplos de prueba | 280 |
+
+Son resultados de la configuración y particiones incluidas en este proyecto. No significan que el modelo tenga la misma exactitud para cualquier texto o dataset.
+
+## ¿Qué IA se utilizó?
+
+El clasificador no utiliza ChatGPT para predecir. El proyecto trae un Transformer Encoder didáctico implementado en Java dentro de `utp.transformerds.ai`, un encoder base en `modelo/base.tds` y un proceso de ajuste fino con el dataset MASSIVE en español. ChatGPT se utilizó como herramienta de apoyo durante el desarrollo y la documentación; este uso se declara en `docs/RESUMEN_EJECUTIVO.md`.
+
+## Estructura principal de carpetas
 
 ```text
-java -jar transformer-ds.jar preentrenar --corpus data/massive-es/pretrain.txt --base resultados/base.tds --epocas 8 --semilla 2026
-java -jar transformer-ds.jar verificar-motor
-java -jar transformer-ds.jar ayuda
+TransformerDS/
+├── data/massive-es/       Dataset y corpus de preentrenamiento
+├── docs/                  Resumen, arquitectura, TAD y guía del video
+├── modelo/                Encoder base
+├── resultados/            Modelo ajustado y métricas de la corrida
+├── src/main/java/
+│   └── utp/transformerds/
+│       ├── ai/             Motor Transformer y entrenamiento
+│       ├── alumno/         Siete estructuras implementadas
+│       ├── app/            Main, consola y verificaciones
+│       ├── data/           Lectura y validación del dataset
+│       └── ds/             Interfaces y clases del proyecto
+├── Compilar.java
+├── pom.xml
+└── transformer-ds.jar
 ```
 
-El encoder y el vocabulario están diseñados para clasificación de textos cortos. La demo es un punto de partida para medir el pipeline y justificar las estructuras del sistema.
+## Documentación
 
-Referencias del diseño [Attention Is All You Need](https://arxiv.org/abs/1706.03762) · [BERT y modelado de lenguaje enmascarado](https://arxiv.org/abs/1810.04805).
+- [Resumen ejecutivo, contribución y declaración de IA](docs/RESUMEN_EJECUTIVO.md)
+- [Arquitectura, resultados y complejidad Big O](docs/COMPLEJIDAD_Y_ARQUITECTURA.md)
+- [Especificación TAD informal y formal](docs/TAD_INFORMAL_Y_FORMAL.md)
+- [Contratos y casos de prueba](docs/CONTRATOS.md)
+- [Guion para el video de YouTube](docs/GUION_VIDEO_YOUTUBE.md)
+- [Indicaciones de entrega](docs/ENTREGA.md)
+- [Cambios implementados](docs/CAMBIOS_IMPLEMENTADOS.md)
+
+## Video de demostración
+
+**Enlace de YouTube:** pendiente de grabación y publicación. Cuando el video esté listo, se agregará aquí y en el resumen ejecutivo. El video puede ser público o no listado, pero debe permitir el acceso al docente.
