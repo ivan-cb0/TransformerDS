@@ -12,14 +12,6 @@ Las siete implementaciones se encuentran en `src/main/java/utp/transformerds/alu
 | `ArregloEtiquetas` | `Estructuras.Etiquetas` | Convierte etiquetas de texto a índices enteros usando arreglos. |
 | `MatrizConfusion` | `Estructuras.Matriz` | Registra los conteos de clasificación y devuelve una copia profunda. |
 
-## Reglas importantes
-
-- Las estructuras propias usan nodos y arreglos; no reemplazan las implementaciones solicitadas por colecciones como `ArrayList`, `LinkedList`, `Stack`, `Queue` o `TreeMap`.
-- Las inserciones de muestras y resultados rechazan IDs duplicados.
-- Las operaciones que reciben referencias o IDs inválidos producen un error controlado o devuelven el valor indicado por el contrato.
-- En una cola o pila vacía, las consultas y retiros devuelven `null`.
-- Los árboles devuelven resultados ordenados de menor a mayor mediante `enOrden()`.
-- La consola busca y elimina resultados en ambos árboles. La pila conserva su propio historial.
 
 ## Verificación automática
 
@@ -41,7 +33,3 @@ java -jar transformer-ds.jar verificar --solo avl
 java -jar transformer-ds.jar verificar --solo arreglo
 java -jar transformer-ds.jar verificar --solo matriz
 ```
-
-La verificación completa de esta versión termina con `Estructuras aprobadas: 7/7`.
-
-Para revisar la especificación de precondiciones, postcondiciones e invariantes, consulta [TAD_INFORMAL_Y_FORMAL.md](TAD_INFORMAL_Y_FORMAL.md).
