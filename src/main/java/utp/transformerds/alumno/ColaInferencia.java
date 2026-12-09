@@ -4,7 +4,6 @@ import java.util.Objects;
 import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Solicitud;
 
-/** Cola FIFO de solicitudes pendientes, implementada con nodos. */
 public final class ColaInferencia implements Estructuras.Cola {
     private static class Nodo {
         Solicitud dato;
