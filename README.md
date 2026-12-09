@@ -23,12 +23,6 @@ Para cumplir el trabajo del curso, el programa utiliza estas estructuras propias
 
 Las implementaciones están en `src/main/java/utp/transformerds/alumno/` y cumplen las interfaces de `ds/Estructuras.java`.
 
-## Requisitos
-
-- JDK 17 o superior.
-- Windows, Linux o macOS.
-- Apache NetBeans es opcional. El proyecto también se puede ejecutar desde CMD, PowerShell o cualquier terminal.
-- Maven es opcional para abrir y construir el proyecto como proyecto Maven.
 
 ## Primera ejecución
 
@@ -46,12 +40,6 @@ El comando `verificar` comprueba las siete estructuras. La salida esperada termi
 El comando `demo --ds alumno` utiliza nuestras implementaciones, ejecuta el ajuste fino, evalúa el conjunto de prueba y muestra una pequeña demostración de la cola, pila, ABB y AVL.
 
 ## Abrir en Apache NetBeans
-
-1. Abre Apache NetBeans.
-2. Selecciona **File → Open Project**.
-3. Busca y selecciona la carpeta del proyecto, donde está el archivo `pom.xml`.
-4. Abre el proyecto y ejecuta **Clean and Build**.
-5. Para ejecutar los comandos del programa, abre la terminal integrada de NetBeans en la carpeta raíz y escribe uno de los comandos de la sección anterior.
 
 También puedes abrirlo con Maven desde una terminal:
 
