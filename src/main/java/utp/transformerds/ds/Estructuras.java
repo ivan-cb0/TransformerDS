@@ -2,7 +2,6 @@ package utp.transformerds.ds;
 
 import utp.transformerds.data.Muestra;
 
-/** Contratos del proyecto. La aplicación usa estas firmas con ambas implementaciones. */
 public interface Estructuras {
     Repositorio repositorio();
     Cola cola();
