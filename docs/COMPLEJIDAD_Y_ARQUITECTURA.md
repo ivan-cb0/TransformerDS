@@ -32,7 +32,6 @@ TransformerDS tiene un flujo de entrenamiento y otro de inferencia. Las estructu
 | CSV y TXT | Archivos de entrenamiento, validación, prueba y corpus. |
 | JAR | Archivo ejecutable generado desde el código fuente. |
 
-El encoder incluido es pequeño y didáctico: una capa, dos cabezas de atención, dimensión 24 y longitud máxima de 24 posiciones (incluye `[CLS]`). No es un servicio externo ni una llamada a ChatGPT.
 
 ## 3. Dataset y configuración del entrenamiento
 
