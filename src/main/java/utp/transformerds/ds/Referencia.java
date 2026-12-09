@@ -6,7 +6,6 @@ import java.util.Objects;
 import java.util.TreeMap;
 import utp.transformerds.data.Muestra;
 
-/** Adaptadores de la biblioteca estándar para usar la IA desde el primer día. */
 public final class Referencia implements Estructuras {
     public Repositorio repositorio() {
         return new Repositorio() {
