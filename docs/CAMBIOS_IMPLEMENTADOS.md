@@ -17,8 +17,7 @@ Se mantuvo la estructura general del proyecto TransformerDS. La mayor parte de l
 
 - Compilación con `java Compilar.java`.
 - Verificación de contratos con `java -jar transformer-ds.jar verificar`: 7 de 7 estructuras aprobadas.
-- Entrenamiento de 14 épocas con semilla 42 sobre MASSIVE 1.1 en español.
+- Entrenamiento de 14 épocas con semilla 42 sobre MASSIVE 1.1 
 - Evaluación del conjunto de prueba: 280 ejemplos, exactitud 91.79 % y macro-F1 0.9167.
 - Prueba de la demo y de la consola con la selección `--ds alumno`.
 
-El modelo ajustado y los archivos de evaluación se encuentran en `resultados/`.
