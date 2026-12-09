@@ -9,7 +9,6 @@ import utp.transformerds.ds.Estructuras;
 import utp.transformerds.ds.Resultado;
 import utp.transformerds.ds.Solicitud;
 
-/** La cola, la pila y los dos árboles reciben trabajo real de la consola. */
 final class ServicioInferencia {
     private final Clasificador modelo;
     private final Estructuras.Cola cola;
