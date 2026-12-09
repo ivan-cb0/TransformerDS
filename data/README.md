@@ -2,7 +2,8 @@
 
 ## Track D incluido · MASSIVE 1.1
 
-Subconjunto didáctico de **MASSIVE 1.1**, localización **es-ES**. Titular indicado en la distribución original, Amazon.com Inc. o sus afiliadas. Los datos incluidos se distribuyen con su licencia **CC BY 4.0**. [Texto de la licencia](massive-es/LICENSE-MASSIVE.txt) · [Repositorio oficial](https://github.com/alexa/massive) · [Ficha de Amazon Science](https://www.amazon.science/code-and-datasets/massive).
+Subconjunto didáctico de **MASSIVE 1.1**
+
 
 | Intención | Train | Valid | Test |
 |---|---:|---:|---:|
