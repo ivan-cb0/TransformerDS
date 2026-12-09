@@ -3,7 +3,6 @@ package utp.transformerds.ai;
 import java.util.List;
 import java.util.Random;
 
-/** Encoder bidireccional. Una capa con atención multicabeza, FFN y dos conexiones residuales. */
 final class Transformer {
     final int dimension;
     final int cabezas;
